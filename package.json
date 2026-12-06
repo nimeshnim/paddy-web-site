@@ -1,0 +1,12 @@
+{
+  "name": "hotel-booking-portal",
+  "version": "1.0.0",
+  "description": "Full-stack hotel website with rooms, availability calendar, booking engine, and payment modes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

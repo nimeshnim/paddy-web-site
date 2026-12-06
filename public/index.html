@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Paddy Field Inn | Boutique Hotel & Stay</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">THE PADDY FILED INN </a>
+      <nav class="nav-links">
+        <a href="#gallery">Gallery & Film</a>
+        <a href="#rooms">Rooms & Suites</a>
+        <a href="#availability">Availability</a>
+        <a href="#book-now" class="btn-nav">Book Direct</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Ambient Background Video -->
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="/images/paddyview01.jpg">
+      <source src=" /images/paddyview01.jpg " />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">Moments to Celebrate </span>
+      <h1>THE PADDY FIELD INN </h1>
+      <p>Experience tranquil paddy views, curated hospitality, and seamless direct reservations with instant confirmation.</p>
+      <div class="hero-actions">
+        <a href="#book-now" class="btn btn-primary">Reserve Your Stay</a>
+        <a href="#gallery" class="btn btn-outline">Watch Resort Tour</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photos & Resort Video Showcase -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Hotel Photos & Video Tour</h2>
+        <p>Explore our river side area, swimming pool, Pavilion hall. and kids park </p>
+      </div>
+
+      <div class="media-grid">
+        <div class="video-card">
+          <video controls preload="metadata" poster="/videos/The Paddy Field Inn2026Videos.mp4">
+            <source src="/videos/paddyoverallviews004.mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+          <div class="media-caption">Property Walkthrough — Suites & Courtyard</div>
+        </div>
+
+        <div class="photo-mosaic">
+          <figure class="photo-item">
+            <img src="/images/balconyview01.jpg" />
+            <figcaption>Balcony Views</figcaption>
+          </figure>
+          <figure class="photo-item">
+            <img src="/images/swimmingpoolview01.jpg"/>
+            <figcaption>Swimming Pool Splash</figcaption>
+          </figure>
+          <figure class="photo-item">
+            <img src="/images/pavilionhall003.jpeg" />
+            <figcaption>Pavilion Hall </figcaption>
+          </figure>
+          <figure class="photo-item">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Wellness Spa" />
+            <figcaption>Ayurvedic Wellness Spa</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Room Categories & Details -->
+  <section id="rooms" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Room Categories & Tariff</h2>
+        <p>Select a room category to inspect amenities or jump straight to booking.</p>
+      </div>
+      <div id="rooms-container" class="rooms-grid">
+        <!-- Populated dynamically via app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Availability Calendar -->
+  <section id="availability" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Live Availability Calendar</h2>
+        <p>Real-time inventory check across room categories. Click any available date to set your check-in.</p>
+      </div>
+
+      <div class="calendar-wrapper">
+        <div class="calendar-controls">
+          <div class="control-group">
+            <label for="cal-room-select">Room Category</label>
+            <select id="cal-room-select"></select>
+          </div>
+          <div class="month-nav">
+            <button type="button" id="prev-month" class="btn-icon">&larr; Prev</button>
+            <strong id="cal-month-label">Month Year</strong>
+            <button type="button" id="next-month" class="btn-icon">Next &rarr;</button>
+          </div>
+          <div class="legend">
+            <span><i class="dot available"></i> Available</span>
+            <span><i class="dot limited"></i> 1 Left</span>
+            <span><i class="dot sold_out"></i> Sold Out</span>
+          </div>
+        </div>
+
+        <div class="calendar-weekdays">
+          <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+        </div>
+        <div id="calendar-grid" class="calendar-grid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Booking Channel & Payment Modes -->
+  <section id="book-now" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Direct Booking & Instant Checkout</h2>
+        <p>Book via our official channel for zero platform fees and flexible payment modes.</p>
+      </div>
+
+      <div class="booking-layout">
+        <form id="booking-form" class="booking-card">
+          <h3>1. Stay & Channel Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="booking-channel">Booking Channel</label>
+              <select id="booking-channel" name="bookingChannel">
+                <option value="Direct Website">Official Website (Best Rate)</option>
+                <option value="Corporate Desk">Corporate / GST Invoice Desk</option>
+                <option value="Phone Concierge">Phone / WhatsApp Concierge</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="booking-room">Room Category</label>
+              <select id="booking-room" name="roomId" required></select>
+            </div>
+            <div class="form-group">
+              <label for="check-in">Check-In Date</label>
+              <input type="date" id="check-in" name="checkIn" required />
+            </div>
+            <div class="form-group">
+              <label for="check-out">Check-Out Date</label>
+              <input type="date" id="check-out" name="checkOut" required />
+            </div>
+            <div class="form-group">
+              <label for="rooms-count">Number of Rooms</label>
+              <input type="number" id="rooms-count" name="roomsCount" min="1" max="5" value="1" required />
+            </div>
+            <div class="form-group">
+              <label for="guests-count">Total Guests</label>
+              <input type="number" id="guests-count" name="guests" min="1" max="12" value="2" required />
+            </div>
+          </div>
+
+          <h3>2. Primary Guest Information</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="guest-name">Full Name</label>
+              <input type="text" id="guest-name" name="guestName" placeholder="e.g., Nimesh Jose" required />
+            </div>
+            <div class="form-group">
+              <label for="guest-email">Email Address</label>
+              <input type="email" id="guest-email" name="guestEmail" placeholder="guest@example.com" required />
+            </div>
+            <div class="form-group full-width">
+              <label for="guest-phone">Phone / WhatsApp Number</label>
+              <input type="tel" id="guest-phone" name="guestPhone" placeholder="+91 98765 43210" required />
+            </div>
+          </div>
+
+          <h3>3. Select Payment Mode</h3>
+          <div class="payment-modes">
+            <label class="payment-option">
+              <input type="radio" name="paymentMode" value="UPI / QR Instant" checked />
+              <span><strong>UPI / QR</strong><small>GPay, PhonePe, Paytm</small></span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="paymentMode" value="Credit / Debit Card" />
+              <span><strong>Card Payment</strong><small>Visa, Mastercard, RuPay</small></span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="paymentMode" value="NetBanking" />
+              <span><strong>NetBanking</strong><small>All Major Indian Banks</small></span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="paymentMode" value="Pay at Hotel" />
+              <span><strong>Pay at Hotel</strong><small>Settle on Check-In</small></span>
+            </label>
+          </div>
+
+          <div id="payment-extra-field" class="form-group">
+            <label for="payment-details" id="payment-details-label">UPI ID / Reference</label>
+            <input type="text" id="payment-details" name="paymentDetails" placeholder="username@upi" />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+          <div id="booking-feedback" class="feedback-banner hidden"></div>
+        </form>
+
+        <!-- Live Price Summary & Recent Reservations -->
+        <aside class="summary-column">
+          <div class="summary-card">
+            <h3>Tariff Breakdown</h3>
+            <div class="summary-row"><span>Room Rate</span><span id="sum-rate">₹0 / night</span></div>
+            <div class="summary-row"><span>Duration</span><span id="sum-nights">0 night(s)</span></div>
+            <div class="summary-row"><span>Rooms</span><span id="sum-rooms">1</span></div>
+            <div class="summary-row"><span>Subtotal</span><span id="sum-subtotal">₹0</span></div>
+            <div class="summary-row"><span>GST (12%)</span><span id="sum-gst">₹0</span></div>
+            <hr />
+            <div class="summary-row total"><span>Total Payable</span><span id="sum-total">₹0</span></div>
+          </div>
+
+          <div class="summary-card mt-20">
+            <h3>Recent Confirmed Bookings</h3>
+            <div id="recent-bookings-list" class="recent-list">
+              <p class="muted">No reservations yet.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 The Pady Field INN  Boutique. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

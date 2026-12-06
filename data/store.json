@@ -1,0 +1,65 @@
+{
+  "rooms": [
+    {
+      "id": "superior-ac",
+      "name": "Superior AC Room",
+      "category": "Deluxe",
+      "pricePerNight": 3200,
+      "maxGuests": 2,
+      "size": "280 sq.ft",
+      "bedType": "King Bed",
+      "totalInventory": 4,
+      "description": "Air-conditioned sanctuary featuring warm wooden interiors, plush bedding, high-speed Wi-Fi, and panoramic garden views.",
+      "amenities": [
+        "Air Conditioning",
+        "Free Wi-Fi",
+        "Smart TV",
+        "En-suite Rain Shower",
+        "Tea/Coffee Maker",
+        "Complimentary Breakfast"
+      ],
+      "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "superior-patio",
+      "name": "Superior Patio Room",
+      "category": "Premium",
+      "pricePerNight": 4100,
+      "maxGuests": 3,
+      "size": "340 sq.ft",
+      "bedType": "King Bed + Daybed",
+      "totalInventory": 3,
+      "description": "Ground-floor luxury suite with a private sit-out patio overlooking lush greenery and serene paddy landscapes.",
+      "amenities": [
+        "Private Patio",
+        "Air Conditioning",
+        "Free Wi-Fi",
+        "Mini Fridge",
+        "Work Desk",
+        "Complimentary Breakfast"
+      ],
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "executive-villa",
+      "name": "Heritage Family Villa",
+      "category": "Suite",
+      "pricePerNight": 6500,
+      "maxGuests": 4,
+      "size": "560 sq.ft",
+      "bedType": "2 Queen Beds",
+      "totalInventory": 2,
+      "description": "Expansive standalone villa crafted for families and extended stays, complete with a living lounge and private deck.",
+      "amenities": [
+        "Private Deck",
+        "Living Lounge",
+        "2 Bathrooms",
+        "Air Conditioning",
+        "Room Service",
+        "Complimentary E-Bike Tour"
+      ],
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "bookings": []
+}
